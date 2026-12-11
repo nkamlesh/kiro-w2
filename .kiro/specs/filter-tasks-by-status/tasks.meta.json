@@ -1,0 +1,168 @@
+{
+  "pbtResults": {
+    "2.1 Write property test for unfiltered listing": {
+      "status": "passed",
+      "lastRunTimestamp": 1796747938049
+    },
+    "2.2 Write property test for order-preserving subsequence": {
+      "status": "passed",
+      "lastRunTimestamp": 1796747938344
+    },
+    "3.2 Write property test for the filter": {
+      "status": "passed",
+      "lastRunTimestamp": 1796747702842
+    }
+  },
+  "executionHistory": {
+    "1. Write bug condition exploration test": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796746621423
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796746632169
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747323431
+      }
+    ],
+    "2.1 Write property test for unfiltered listing": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796746623331
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747327636
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747474647
+      }
+    ],
+    "2.2 Write property test for order-preserving subsequence": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796746624471
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747478361
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747550520
+      }
+    ],
+    "3.1 Implement the filter in `app/main.py`": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796746624597
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747555405
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747649608
+      }
+    ],
+    "3.2 Write property test for the filter": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796746624832
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747654057
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747714007
+      }
+    ],
+    "3.3 Add edge-case test that an unknown status returns `[]` with 200": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796746624933
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747717972
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747785011
+      }
+    ],
+    "3.4 Verify the exploration test now passes and preservation tests still pass": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796746625049
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747793701
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747951370
+      }
+    ],
+    "4. Checkpoint: run the full suite": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796746625157
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747960316
+      },
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796748186744
+      }
+    ],
+    "2. Write preservation tests (before the fix)": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747550664
+      }
+    ],
+    "3. Fix status filtering in `list_tasks`": [
+      {
+        "executionId": "e25d77ce-b303-47aa-a600-67343ae3d3a6",
+        "chatSessionId": "sess_02fa403c-6bb0-4869-a4c4-9a91ff2f12b2",
+        "timestamp": 1796747951513
+      }
+    ]
+  }
+}
